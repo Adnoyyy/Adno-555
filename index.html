@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JavaScript Project</title>
+
+<style>
+body{
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:rgb(255, 255, 255);
+  text-align:center;
+}
+ 
+header{
+  padding:30px;
+  animation: slideDown 1.2s; 
+}
+
+@keyframes slideDown{
+  from{transform:translateY(-50px); opacity:0}
+  to{transform:translateY(0); opacity:1}
+}
+
+nav button{
+  padding:12px 20px;
+  margin:5px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(to right,#00c6ff,#0072ff);
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+nav button:hover{
+  transform:scale(1.1);
+}
+
+#content{
+  background:white;
+  color:#333;
+  width:85%;
+  margin:20px auto;
+  padding:30px;
+  border-radius:20px;
+  animation: fadeIn 1s;
+}
+
+@keyframes fadeIn{
+  from{opacity:0}
+  to{opacity:1}
+}
+
+.chapter-btn{
+  padding:10px 15px;
+  margin:5px;
+  border:none;
+  border-radius:8px;
+  background:#198754;
+  color:rgb(193, 32, 32);
+  cursor:pointer;
+}
+
+.chapter-btn:hover{
+  background:#145c32;
+}
+
+img{
+  width:150px;
+  border-radius:50%;
+  margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1> JavaScript Interactive Project </h1>
+  <nav>
+    <button onclick="home()">Home</button>
+    <button onclick="about()">About</button>
+    <button onclick="chapters()">Chapters</button>
+  </nav>
+</header>
+
+<div id="content">
+  <h2>welcome </h2>
+  <p>Baro JavaScript si casri ah, qurux badan, oo dhaqdhaqaaq leh.</p>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
